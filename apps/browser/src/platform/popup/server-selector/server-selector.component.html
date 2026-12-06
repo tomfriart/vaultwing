@@ -1,0 +1,24 @@
+<div class="tw-mb-1" bitTypography="body2">
+  @if (hostname(); as host) {
+    {{ "accessing" | i18n }}:
+    <button
+      id="server-selector_button_change-server"
+      type="button"
+      bitLink
+      [title]="'vaultwingChangeServer' | i18n"
+      (click)="openServerDialog()"
+    >
+      <b class="tw-font-medium">{{ host }}</b>
+    </button>
+  } @else {
+    {{ "vaultwingNoServerSet" | i18n }}
+    <button
+      id="server-selector_button_set-server"
+      type="button"
+      bitLink
+      (click)="openServerDialog()"
+    >
+      {{ "vaultwingSetServer" | i18n }}
+    </button>
+  }
+</div>

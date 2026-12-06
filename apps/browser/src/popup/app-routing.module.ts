@@ -3,7 +3,6 @@ import { ActivatedRouteSnapshot, RouteReuseStrategy, RouterModule, Routes } from
 
 import { AuthenticationTimeoutComponent } from "@bitwarden/angular/auth/components/authentication-timeout.component";
 import { AuthRoute } from "@bitwarden/angular/auth/constants";
-import { EnvironmentSelectorComponent } from "@bitwarden/angular/auth/environment-selector/environment-selector.component";
 import {
   activeAuthGuard,
   authGuard,
@@ -17,12 +16,7 @@ import {
 import { LoginViaWebAuthnComponent } from "@bitwarden/angular/auth/login-via-webauthn/login-via-webauthn.component";
 import { ChangePasswordComponent } from "@bitwarden/angular/auth/password-management/change-password";
 import { SetInitialPasswordComponent } from "@bitwarden/angular/auth/password-management/set-initial-password/set-initial-password.component";
-import {
-  RegistrationFinishComponent,
-  RegistrationStartComponent,
-  RegistrationStartSecondaryComponent,
-  RegistrationStartSecondaryComponentData,
-} from "@bitwarden/angular/auth/registration";
+import { RegistrationFinishComponent } from "@bitwarden/angular/auth/registration";
 import { canAccessFeature } from "@bitwarden/angular/platform/guard/feature-flag.guard";
 import { featureFlaggedRoute } from "@bitwarden/angular/platform/utils/feature-flagged-route";
 import {
@@ -37,7 +31,6 @@ import {
 import {
   LoginComponent,
   LoginDecryptionOptionsComponent,
-  LoginSecondaryContentComponent,
   LoginViaAuthRequestComponent,
   NewDeviceVerificationComponent,
   PasswordHintComponent,
@@ -84,6 +77,7 @@ import {
 import { PhishingWarningComponent } from "../dirt/phishing-detection/popup/phishing-warning.component";
 import { ProtectedByComponent } from "../dirt/phishing-detection/popup/protected-by-component";
 import BrowserPopupUtils from "../platform/browser/browser-popup-utils";
+import { ServerSelectorComponent } from "../platform/popup/server-selector/server-selector.component";
 import { popupRouterCacheGuard } from "../platform/popup/view-cache/popup-router-cache.service";
 import { RouteCacheOptions } from "../platform/services/popup-view-cache-background.service";
 import { CredentialGeneratorHistoryComponent } from "../tools/popup/generator/credential-generator-history.component";
@@ -486,36 +480,6 @@ const routes: Routes = [
     component: ExtensionAnonLayoutWrapperComponent,
     children: [
       {
-        path: AuthRoute.SignUp,
-        canActivate: [unauthGuardFn()],
-        data: {
-          elevation: 1,
-          pageTitle: {
-            key: "createAccount",
-          },
-          showBackButton: true,
-          hidePageIcon: true,
-          contentVerticalPadding: "compact",
-          footerVerticalPadding: "compact",
-          heroTextAlignment: "left",
-          hideFooter: true,
-        } satisfies RouteDataProperties & ExtensionAnonLayoutWrapperData,
-        children: [
-          {
-            path: "",
-            component: RegistrationStartComponent,
-          },
-          {
-            path: "",
-            component: RegistrationStartSecondaryComponent,
-            outlet: "secondary",
-            data: {
-              loginRoute: `/${AuthRoute.Login}`,
-            } satisfies RegistrationStartSecondaryComponentData,
-          },
-        ],
-      },
-      {
         path: AuthRoute.FinishSignUp,
         canActivate: [unauthGuardFn()],
         data: {
@@ -559,10 +523,9 @@ const routes: Routes = [
         } satisfies RouteDataProperties & ExtensionAnonLayoutWrapperData,
         children: [
           { path: "", component: LoginComponent },
-          { path: "", component: LoginSecondaryContentComponent, outlet: "secondary" },
           {
             path: "",
-            component: EnvironmentSelectorComponent,
+            component: ServerSelectorComponent,
             outlet: "environment-selector",
           },
         ],
@@ -586,7 +549,7 @@ const routes: Routes = [
           { path: "", component: LoginViaWebAuthnComponent },
           {
             path: "",
-            component: EnvironmentSelectorComponent,
+            component: ServerSelectorComponent,
             outlet: "environment-selector",
           },
         ],
@@ -608,7 +571,7 @@ const routes: Routes = [
           { path: "", component: SsoComponent },
           {
             path: "",
-            component: EnvironmentSelectorComponent,
+            component: ServerSelectorComponent,
             outlet: "environment-selector",
           },
         ],
@@ -631,7 +594,7 @@ const routes: Routes = [
           { path: "", component: LoginViaAuthRequestComponent },
           {
             path: "",
-            component: EnvironmentSelectorComponent,
+            component: ServerSelectorComponent,
             outlet: "environment-selector",
           },
         ],
@@ -654,7 +617,7 @@ const routes: Routes = [
           { path: "", component: PasswordHintComponent },
           {
             path: "",
-            component: EnvironmentSelectorComponent,
+            component: ServerSelectorComponent,
             outlet: "environment-selector",
           },
         ],

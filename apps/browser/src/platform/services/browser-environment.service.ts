@@ -3,7 +3,11 @@
 import { firstValueFrom } from "rxjs";
 
 import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
-import { Region, RegionConfig } from "@bitwarden/common/platform/abstractions/environment.service";
+import {
+  Region,
+  RegionConfig,
+  Urls,
+} from "@bitwarden/common/platform/abstractions/environment.service";
 import { LogService } from "@bitwarden/common/platform/abstractions/log.service";
 import { DefaultEnvironmentService } from "@bitwarden/common/platform/services/default-environment.service";
 import { StateProvider } from "@bitwarden/common/platform/state";
@@ -11,6 +15,12 @@ import { StateProvider } from "@bitwarden/common/platform/state";
 import { GroupPolicyEnvironment } from "../../admin-console/types/group-policy-environment";
 import { devFlagEnabled, devFlagValue } from "../flags";
 
+import { SelfHostedOnlyEnvironment } from "./self-hosted-only-environment";
+
+/**
+ * Vaultwing only connects to self-hosted servers: it offers no cloud regions, and an environment
+ * that has no server set resolves to no URLs instead of Bitwarden's cloud.
+ */
 export class BrowserEnvironmentService extends DefaultEnvironmentService {
   constructor(
     private logService: LogService,
@@ -19,6 +29,18 @@ export class BrowserEnvironmentService extends DefaultEnvironmentService {
     additionalRegionConfigs: RegionConfig[] = [],
   ) {
     super(stateProvider, accountService, additionalRegionConfigs);
+  }
+
+  /**
+   * No cloud regions are offered. A stored cloud region, such as one saved before the extension
+   * became self-hosted only, is treated as a server that has not been set up.
+   */
+  availableRegions(): RegionConfig[] {
+    return [];
+  }
+
+  protected buildEnvironment(_region: Region, urls: Urls): SelfHostedOnlyEnvironment {
+    return new SelfHostedOnlyEnvironment(urls ?? {});
   }
 
   async hasManagedEnvironment(): Promise<boolean> {
