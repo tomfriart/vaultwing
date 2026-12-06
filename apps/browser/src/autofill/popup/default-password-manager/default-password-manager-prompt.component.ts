@@ -11,7 +11,6 @@ import { Router } from "@angular/router";
 import { firstValueFrom, map } from "rxjs";
 
 import { AbstractThemingService } from "@bitwarden/angular/platform/services/theming/theming.service.abstraction";
-import { BitwardenLogo } from "@bitwarden/assets/svg";
 import { BrowserClientVendors } from "@bitwarden/common/autofill/constants";
 import { FeatureFlag } from "@bitwarden/common/enums/feature-flag.enum";
 import { ConfigService } from "@bitwarden/common/platform/abstractions/config/config.service";
@@ -27,6 +26,7 @@ import { I18nPipe } from "@bitwarden/ui-common";
 
 import { BrowserApi } from "../../../platform/browser/browser-api";
 import BrowserPopupUtils from "../../../platform/browser/browser-popup-utils";
+import { VaultwingLogo } from "../../../platform/popup/brand/vaultwing-logo";
 import { PopOutComponent } from "../../../platform/popup/components/pop-out.component";
 import { PopupHeaderComponent } from "../../../platform/popup/layout/popup-header.component";
 import { PopupPageComponent } from "../../../platform/popup/layout/popup-page.component";
@@ -91,7 +91,7 @@ export class DefaultPasswordManagerPromptComponent implements OnInit {
     { initialValue: false },
   );
 
-  protected readonly logo = BitwardenLogo;
+  protected readonly logo = VaultwingLogo;
   protected readonly backgroundIllustration = computed(() =>
     this.isDarkTheme() ? DefaultPasswordBackgroundDark : DefaultPasswordBackgroundLight,
   );

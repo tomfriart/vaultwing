@@ -1,20 +1,20 @@
 {
   "appName": {
-    "message": "Bitwarden"
+    "message": "Vaultwing"
   },
   "appLogoLabel": {
-    "message": "הלוגו של Bitwarden"
+    "message": "הלוגו של Vaultwing"
   },
   "extName": {
-    "message": "מנהל הסיסמאות Bitwarden",
+    "message": "מנהל הסיסמאות Vaultwing",
     "description": "Extension name, MUST be less than 40 characters (Safari restriction)"
   },
   "extNameBeta": {
-    "message": "Bitwarden Password Manager בטא",
+    "message": "Vaultwing Password Manager בטא",
     "description": "Extension name for the beta channel, MUST be less than 40 characters (Safari restriction)"
   },
   "extDesc": {
-    "message": "בבית, בעבודה, או בדרך, Bitwarden מאבטח בקלות את כל הסיסמאות, מפתחות הגישה, והמידע הרגיש שלך",
+    "message": "בבית, בעבודה, או בדרך, Vaultwing מאבטח בקלות את כל הסיסמאות, מפתחות הגישה, והמידע הרגיש שלך",
     "description": "Extension description, MUST be less than 112 characters (Safari restriction)"
   },
   "loginOrCreateNewAccount": {
@@ -27,13 +27,13 @@
     "message": "צור חשבון"
   },
   "welcomeToBitwarden": {
-    "message": "Welcome to Bitwarden"
+    "message": "Welcome to Vaultwing"
   },
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
   "newToBitwarden": {
-    "message": "חדש ב־Bitwarden?"
+    "message": "חדש ב־Vaultwing?"
   },
   "logInWithPasskey": {
     "message": "כניסה עם מפתח גישה"
@@ -330,19 +330,19 @@
     "message": "להמשיך אל יישום רשת?"
   },
   "continueToWebAppDesc": {
-    "message": "גלה עוד תכונות של חשבון ה־Bitwarden שלך ביישום הרשת."
+    "message": "גלה עוד תכונות של חשבון ה־Vaultwing שלך ביישום הרשת."
   },
   "continueToHelpCenter": {
     "message": "להמשיך אל מרכז העזרה?"
   },
   "continueToHelpCenterDesc": {
-    "message": "למד עוד אודות אופן השימוש ב־Bitwarden במרכז העזרה."
+    "message": "למד עוד אודות אופן השימוש ב־Vaultwing במרכז העזרה."
   },
   "continueToBrowserExtensionStore": {
     "message": "להמשיך אל חנות הרחבות דפדפן?"
   },
   "continueToBrowserExtensionStoreDesc": {
-    "message": "עזור לאחרים לגלות אם Bitwarden מתאים להם. בקר בחנות הרחבות הדפדפן שלך והשאר דירוג עכשיו."
+    "message": "עזור לאחרים לגלות אם Vaultwing מתאים להם. בקר בחנות הרחבות הדפדפן שלך והשאר דירוג עכשיו."
   },
   "fingerprintPhrase": {
     "message": "ביטוי טביעת אצבע",
@@ -359,31 +359,31 @@
     "message": "צא"
   },
   "aboutBitwarden": {
-    "message": "אודות Bitwarden"
+    "message": "אודות Vaultwing"
   },
   "about": {
     "message": "אודות"
   },
   "moreFromBitwarden": {
-    "message": "עוד מאת Bitwarden"
+    "message": "עוד מאת Vaultwing"
   },
   "continueToBitwardenDotCom": {
     "message": "להמשיך אל bitwarden.com?"
   },
   "bitwardenForBusiness": {
-    "message": "Bitwarden לעסקים"
+    "message": "Vaultwing לעסקים"
   },
   "bitwardenAuthenticator": {
-    "message": "מאמת Bitwarden"
+    "message": "מאמת Vaultwing"
   },
   "continueToAuthenticatorPageDesc": {
-    "message": "מאמת Bitwarden מאפשר לך לאחסן מפתחות מאמת וליצור קודי TOTP עבור זרימת אימות דו־שלבית. למד עוד באתר האינטרנט bitwarden.com"
+    "message": "מאמת Vaultwing מאפשר לך לאחסן מפתחות מאמת וליצור קודי TOTP עבור זרימת אימות דו־שלבית. למד עוד באתר האינטרנט bitwarden.com"
   },
   "bitwardenSecretsManager": {
-    "message": "מנהל הסודות של Bitwarden"
+    "message": "מנהל הסודות של Vaultwing"
   },
   "continueToSecretsManagerPageDesc": {
-    "message": "אחסן, נהל, ושתף בבטחה סודות מפתח עם מנהל הסודות של Bitwarden. למד עוד באתר האינטרנט bitwarden.com."
+    "message": "אחסן, נהל, ושתף בבטחה סודות מפתח עם מנהל הסודות של Vaultwing. למד עוד באתר האינטרנט bitwarden.com."
   },
   "passwordlessDotDev": {
     "message": "Passwordless.dev"
@@ -392,10 +392,10 @@
     "message": "צור חוויית כניסה חלקה ובטוחה חופשית מסיסמאות מסורתיות עם Passwordless.dev. למד עוד באתר האינטרנט bitwarden.com."
   },
   "freeBitwardenFamilies": {
-    "message": "Bitwarden למשפחות בחינם"
+    "message": "Vaultwing למשפחות בחינם"
   },
   "freeBitwardenFamiliesPageDesc": {
-    "message": "אתה זכאי ל־Bitwarden למשפחות בחינם. ממש הצעה זו היום ביישום הרשת."
+    "message": "אתה זכאי ל־Vaultwing למשפחות בחינם. ממש הצעה זו היום ביישום הרשת."
   },
   "version": {
     "message": "גירסה"
@@ -484,13 +484,13 @@
     "message": "עזרה & משוב"
   },
   "helpCenter": {
-    "message": "מרכז העזרה של Bitwarden"
+    "message": "מרכז העזרה של Vaultwing"
   },
   "communityForums": {
-    "message": "גלה את פורומי קהילת Bitwarden"
+    "message": "גלה את פורומי קהילת Vaultwing"
   },
   "contactSupport": {
-    "message": "פנה לתמיכת Bitwarden"
+    "message": "פנה לתמיכת Vaultwing"
   },
   "sync": {
     "message": "סנכרן"
@@ -512,7 +512,7 @@
     "message": "צור אוטומטית סיסמאות חזקות ויחודיות עבור פרטי הכניסה שלך."
   },
   "bitWebVaultApp": {
-    "message": "יישום הרשת של Bitwarden"
+    "message": "יישום הרשת של Vaultwing"
   },
   "select": {
     "message": "בחר"
@@ -890,7 +890,7 @@
     "message": "הורד ואז שתף את דוח האבחון עם"
   },
   "bitwardenSupport": {
-    "message": "תמיכת Bitwarden",
+    "message": "תמיכת Vaultwing",
     "description": "Link text following the troubleshooting description sentence. 'Bitwarden' should not be translated."
   },
   "download": {
@@ -1107,10 +1107,10 @@
     "message": "הפוך את האימות הדו־שלבי לחלק"
   },
   "totpHelper": {
-    "message": "Bitwarden יכול לאחסן ולמלא קודים של אימות דו־שלבי. העתק והדבק את המפתח לתוך שדה זה."
+    "message": "Vaultwing יכול לאחסן ולמלא קודים של אימות דו־שלבי. העתק והדבק את המפתח לתוך שדה זה."
   },
   "totpHelperWithCapture": {
-    "message": "Bitwarden יכול לאחסן ולמלא קודים של אימות דו־שלבי. בחר את סמל המצלמה כדי לצלם את הקוד QR המאמת של אתר זה, או העתק והדבק את המפתח לתוך שדה זה."
+    "message": "Vaultwing יכול לאחסן ולמלא קודים של אימות דו־שלבי. בחר את סמל המצלמה כדי לצלם את הקוד QR המאמת של אתר זה, או העתק והדבק את המפתח לתוך שדה זה."
   },
   "learnMoreAboutAuthenticators": {
     "message": "למד עוד על מאמתים"
@@ -1200,7 +1200,7 @@
     "message": "כניסה דו־שלבית הופכת את החשבון שלך למאובטח יותר בכך שאתה נדרש לאמת את הכניסה שלך עם מכשיר אחר כמו מפתח אבטחה, יישום מאמת, מסרון, שיחת טלפון, או דוא\"ל. ניתן להגדיר כניסה דו־שלבית בכספת הרשת bitwarden.com. האם ברצונך לבקר באתר כעת?"
   },
   "twoStepLoginConfirmationContent": {
-    "message": "הפוך את החשבון שלך למאובטח יותר על ידי הגדרת כניסה דו־שלבית ביישום הרשת של Bitwarden."
+    "message": "הפוך את החשבון שלך למאובטח יותר על ידי הגדרת כניסה דו־שלבית ביישום הרשת של Vaultwing."
   },
   "twoStepLoginConfirmationTitle": {
     "message": "להמשיך אל יישום הרשת?"
@@ -1359,7 +1359,7 @@
     "message": "עבור להגדרה"
   },
   "notificationAddDesc": {
-    "message": "האם ברצונך שתוכנת Bitwarden תזכור סיסמה זו עבורך?"
+    "message": "האם ברצונך שתוכנת Vaultwing תזכור סיסמה זו עבורך?"
   },
   "notificationAddSave": {
     "message": "שמור"
@@ -1395,11 +1395,11 @@
     }
   },
   "notificationLoginSaveConfirmation": {
-    "message": "נשמר ב־Bitwarden.",
+    "message": "נשמר ב־Vaultwing.",
     "description": "Shown to user after item is saved."
   },
   "notificationLoginUpdatedConfirmation": {
-    "message": "עודכן ב־Bitwarden.",
+    "message": "עודכן ב־Vaultwing.",
     "description": "Shown to user after item is updated."
   },
   "selectItemAriaLabel": {
@@ -1497,13 +1497,13 @@
     "message": "שאל אם לשמור מפתחות גישה חדשים או להיכנס עם מפתחות גישה השמורים בכספת שלך. חל על כל המשתמשים המחוברים."
   },
   "notificationChangeDesc": {
-    "message": "האם ברצונך לעדכן את הסיסמה הזו בתוכנת Bitwarden?"
+    "message": "האם ברצונך לעדכן את הסיסמה הזו בתוכנת Vaultwing?"
   },
   "notificationChangeSave": {
     "message": "עדכן"
   },
   "notificationUnlockDesc": {
-    "message": "בטל נעילת כספת ה־Bitwarden שלך כדי להשלים את בקשת המילוי האוטומטי."
+    "message": "בטל נעילת כספת ה־Vaultwing שלך כדי להשלים את בקשת המילוי האוטומטי."
   },
   "notificationUnlock": {
     "message": "בטל נעילה"
@@ -1801,10 +1801,10 @@
     "message": "סיסמה זו תשמש כדי לייצא ולייבא קובץ זה"
   },
   "accountRestrictedOptionDescription": {
-    "message": "השתמש במפתח הצפנת החשבון שלך, הנגזר משם המשתמש והסיסמה הראשית של חשבונך, כדי להצפין את הייצוא ולהגביל את הייבוא רק לחשבון Bitwarden הנוכחי."
+    "message": "השתמש במפתח הצפנת החשבון שלך, הנגזר משם המשתמש והסיסמה הראשית של חשבונך, כדי להצפין את הייצוא ולהגביל את הייבוא רק לחשבון Vaultwing הנוכחי."
   },
   "passwordProtectedOptionDescription": {
-    "message": "הגדר סיסמת קובץ כדי להצפין את הייצוא ולייבא אותו לכל חשבון Bitwarden באמצעות הסיסמה לפענוח."
+    "message": "הגדר סיסמת קובץ כדי להצפין את הייצוא ולייבא אותו לכל חשבון Vaultwing באמצעות הסיסמה לפענוח."
   },
   "exportTypeHeading": {
     "message": "סוג ייצוא"
@@ -1833,7 +1833,7 @@
     "message": "ייצוא זה מצפין את הנתונים שלך באמצעות מפתח ההצפנה של חשבונך. אם אי פעם תבצע סיבוב למפתח ההצפנה של חשבונך, תצטרך לייצא שוב משום שלא תוכל לפענח קובץ ייצוא זה."
   },
   "encExportAccountWarningDesc": {
-    "message": "מפתחות הצפנת חשבון הם ייחודים לכל חשבון משתמש של Bitwarden, לכן אינך יכול לייבא ייצוא מוצפן אל תוך חשבון אחר."
+    "message": "מפתחות הצפנת חשבון הם ייחודים לכל חשבון משתמש של Vaultwing, לכן אינך יכול לייבא ייצוא מוצפן אל תוך חשבון אחר."
   },
   "exportMasterPassword": {
     "message": "הזן את הסיסמה הראשית שלך עבור יצוא המידע מהכספת."
@@ -1857,7 +1857,7 @@
     "message": "הוסף תיקייה משותפת"
   },
   "bitwardenForBusinessPageDesc": {
-    "message": "Bitwarden לעסקים מאפשר לך לשתף את פריטי הכספת שלך עם אחרים על ידי שימוש בארגון. למד עוד באתר האינטרנט bitwarden.com."
+    "message": "Vaultwing לעסקים מאפשר לך לשתף את פריטי הכספת שלך עם אחרים על ידי שימוש בארגון. למד עוד באתר האינטרנט bitwarden.com."
   },
   "moveToOrganization": {
     "message": "העבר לארגון"
@@ -2059,7 +2059,7 @@
     "message": "רכוש פרימיום"
   },
   "premiumPurchaseAlertV2": {
-    "message": "אתה יכול לרכוש פרימיום מהגדרות החשבון שלך ביישום הרשת של Bitwarden."
+    "message": "אתה יכול לרכוש פרימיום מהגדרות החשבון שלך ביישום הרשת של Vaultwing."
   },
   "premiumFeatures": {
     "message": "שדרג לפרימיום וקבל:"
@@ -2165,7 +2165,7 @@
     "message": "יישום מאמת"
   },
   "authenticatorAppDescV2": {
-    "message": "הזן קוד שנוצר על ידי יישום מאמת כמו מאמת Bitwarden.",
+    "message": "הזן קוד שנוצר על ידי יישום מאמת כמו מאמת Vaultwing.",
     "description": "'Bitwarden Authenticator' is a product name and should not be translated."
   },
   "yubiKeyTitleV2": {
@@ -2198,7 +2198,7 @@
     "message": "סביבה באירוח עצמי"
   },
   "selfHostedBaseUrlHint": {
-    "message": "ציין את בסיס ה־URL של התקנת Bitwarden באירוח מקומי שלך. דוגמה: https://bitwarden.company.com"
+    "message": "ציין את בסיס ה־URL של התקנת Vaultwing באירוח מקומי שלך. דוגמה: https://vaultwing.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "עבור תצורה מתקדמת, באפשרותך לציין את בסיס ה־URL של כל שירות בנפרד."
@@ -2251,7 +2251,7 @@
     "message": "מצא בקלות הצעות למילוי אוטומטי"
   },
   "autofillSpotlightDesc": {
-    "message": "השבת את המילוי האוטומטי של הדפדפן שלך, כך שהוא לא יתנגש עם Bitwarden."
+    "message": "השבת את המילוי האוטומטי של הדפדפן שלך, כך שהוא לא יתנגש עם Vaultwing."
   },
   "turnOffBrowserAutofill": {
     "message": "השבת את המילוי האוטומטי של $BROWSER$",
@@ -2308,7 +2308,7 @@
     "message": "הצג הצעות למילוי אוטומטי על שדות טופס"
   },
   "howDoesBitwardenProtectFromPhishing": {
-    "message": "כיצד Bitwarden מגנה על הנתונים שלך מדיוג?"
+    "message": "כיצד Vaultwing מגנה על הנתונים שלך מדיוג?"
   },
   "currentWebsite": {
     "message": "אתר נוכחי"
@@ -3253,7 +3253,7 @@
     "message": "האם אתה בטוח שברצונך לסובב את מפתח ההצפנה של החשבון שלך?"
   },
   "updateEncryptionKeyWarning": {
-    "message": "לאחר עדכון מפתח ההצפנה שלך, עליך להתנתק ולהתחבר מחדש בכל אפליקציות Bitwarden שבהן אתה משתמש כעת (כגון האפליקציה לנייד או תוספי הדפדפן). אי-התנתקות והתחברות מחדש (שמורידות את מפתח ההצפנה החדש שלך) עלולה לגרום לפגיעה בנתונים. ננסה להתנתק אותך אוטומטית, אך הדבר עלול להתעכב."
+    "message": "לאחר עדכון מפתח ההצפנה שלך, עליך להתנתק ולהתחבר מחדש בכל אפליקציות Vaultwing שבהן אתה משתמש כעת (כגון האפליקציה לנייד או תוספי הדפדפן). אי-התנתקות והתחברות מחדש (שמורידות את מפתח ההצפנה החדש שלך) עלולה לגרום לפגיעה בנתונים. ננסה להתנתק אותך אוטומטית, אך הדבר עלול להתעכב."
   },
   "updateEncryptionKeyAccountExportWarning": {
     "message": "כל ייצוא מוגבל לחשבון ששמרת יהפוך ללא תקף."
@@ -3281,10 +3281,10 @@
     "message": "הגדר PIN"
   },
   "setYourPinCode": {
-    "message": "קבע קוד PIN לביטול נעילת Bitwarden. הגדרות הPIN יאופסו אם תבצע יציאה מהתוכנה."
+    "message": "קבע קוד PIN לביטול נעילת Vaultwing. הגדרות הPIN יאופסו אם תבצע יציאה מהתוכנה."
   },
   "setPinCode": {
-    "message": "באפשרותך להשתמש ב־PIN זה כדי לבטל את נעילת Bitwarden. ה־PIN שלך יאופס אם אי פעם תצא באופן מלא מהיישום."
+    "message": "באפשרותך להשתמש ב־PIN זה כדי לבטל את נעילת Vaultwing. ה־PIN שלך יאופס אם אי פעם תצא באופן מלא מהיישום."
   },
   "pinRequired": {
     "message": "נדרש קוד PIN."
@@ -3305,7 +3305,7 @@
     "message": "ממתין לאישור משולחן העבודה"
   },
   "awaitDesktopDesc": {
-    "message": "אנא אשר באמצעות זיהוי ביומטרי ביישום שולחן העבודה של Bitwarden בכדי להגדיר זיהוי ביומטרי עבור דפדפן."
+    "message": "אנא אשר באמצעות זיהוי ביומטרי ביישום שולחן העבודה של Vaultwing בכדי להגדיר זיהוי ביומטרי עבור דפדפן."
   },
   "lockWithMasterPassOnRestart": {
     "message": "נעל בעזרת הסיסמה הראשית בהפעלת הדפדפן מחדש"
@@ -3420,7 +3420,7 @@
     "message": "הטופס מאורח על ידי דומיין שונה מה־URI של הכניסה השמורה שלך. בחר \"בסדר\" כדי למלא אוטומטית בכל זאת, או \"ביטול\" כדי לעצור."
   },
   "autofillIframeWarningTip": {
-    "message": "כדי למנוע אזהרה זו בעתיד, שמור את URI זה, $HOSTNAME$, בפריט כניסת Bitwarden שלך עבור אתר זה.",
+    "message": "כדי למנוע אזהרה זו בעתיד, שמור את URI זה, $HOSTNAME$, בפריט כניסת Vaultwing שלך עבור אתר זה.",
     "placeholders": {
       "hostname": {
         "content": "$1",
@@ -3429,7 +3429,7 @@
     }
   },
   "topLayerHijackWarning": {
-    "message": "עמוד זה מפריע לחוויית Bitwarden. התפריט המוטבע של Bitwarden הושבת זמנית כאמצעי בטיחות."
+    "message": "עמוד זה מפריע לחוויית Vaultwing. התפריט המוטבע של Vaultwing הושבת זמנית כאמצעי בטיחות."
   },
   "setMasterPassword": {
     "message": "הגדר סיסמה ראשית"
@@ -3486,7 +3486,7 @@
     "message": "הסיסמה הראשית החדשה השלך לא עומדת בדרישות המדיניות."
   },
   "receiveMarketingEmails": {
-    "message": "קבל עדכונים מ-Bitwarden בתיבת הדואר הנכנס שלך."
+    "message": "קבל עדכונים מ-Vaultwing בתיבת הדואר הנכנס שלך."
   },
   "unsubscribe": {
     "message": "בטל הרשמה"
@@ -3531,13 +3531,13 @@
     "message": "שילוב הדפדפן אינו מוגדר"
   },
   "desktopIntegrationDisabledDesc": {
-    "message": "שילוב הדפדפן אינו מוגדר ביישום שולחן העבודה של Bitwarden. אנא הגדר אותו בהגדרות שבתוך יישום שולחן העבודה."
+    "message": "שילוב הדפדפן אינו מוגדר ביישום שולחן העבודה של Vaultwing. אנא הגדר אותו בהגדרות שבתוך יישום שולחן העבודה."
   },
   "startDesktopTitle": {
-    "message": "הפעל את יישום שולחן העבודה של Bitwarden"
+    "message": "הפעל את יישום שולחן העבודה של Vaultwing"
   },
   "startDesktopDesc": {
-    "message": "יישום שולחן העבודה של Bitwarden צריך להיות מופעל לפני שניתן לבטל נעילה עם זיהוי ביומטרי."
+    "message": "יישום שולחן העבודה של Vaultwing צריך להיות מופעל לפני שניתן לבטל נעילה עם זיהוי ביומטרי."
   },
   "errorEnableBiometricTitle": {
     "message": "לא ניתן להגדיר זיהוי ביומטרי"
@@ -3591,13 +3591,13 @@
     "message": "זיהוי ביומטרי נכשל"
   },
   "biometricsFailedDesc": {
-    "message": "לא ניתן להשלים זיהוי ביומטרי, שקול להשתמש במפתח ראשי או לצאת. אם הדבר נמשך, אנא צור קשר עם תמיכת Bitwarden."
+    "message": "לא ניתן להשלים זיהוי ביומטרי, שקול להשתמש במפתח ראשי או לצאת. אם הדבר נמשך, אנא צור קשר עם תמיכת Vaultwing."
   },
   "nativeMessagingPermissionErrorTitle": {
     "message": "לא ניתנה הרשאה"
   },
   "nativeMessagingPermissionErrorDesc": {
-    "message": "ללא הרשאה לתקשר עם אפליקציית Bitwarden לשולחן העבודה, לא נוכל לספק ביומטריה בתוסף הדפדפן. נסה שוב."
+    "message": "ללא הרשאה לתקשר עם אפליקציית Vaultwing לשולחן העבודה, לא נוכל לספק ביומטריה בתוסף הדפדפן. נסה שוב."
   },
   "nativeMessagingPermissionSidebarTitle": {
     "message": "שגיאה בבקשת הרשאה"
@@ -3634,7 +3634,7 @@
     "message": "דומיינים מוחרגים"
   },
   "excludedDomainsDesc": {
-    "message": "Bitwarden לא יבקש לשמור פרטי כניסה עבור הדומיינים האלה. אתה מוכרח לרענן את העמוד כדי שהשינויים ייכנסו לתוקף."
+    "message": "Vaultwing לא יבקש לשמור פרטי כניסה עבור הדומיינים האלה. אתה מוכרח לרענן את העמוד כדי שהשינויים ייכנסו לתוקף."
   },
   "blockedDomainsDesc": {
     "message": "לא יוצעו מילוי אוטומטי ותכונות קשורות אחרות עבור האתרים האלה. אתה מוכרח לרענן את העמוד כדי שהשינויים ייכנסו לתוקף."
@@ -3766,24 +3766,24 @@
     "message": "איור של רשימת כניסות בסיכון."
   },
   "welcomeDialogGraphicAlt": {
-    "message": "איור של פריסת עמוד הכספת של Bitwarden."
+    "message": "איור של פריסת עמוד הכספת של Vaultwing."
   },
   "generatePasswordSlideDesc": {
-    "message": "צור במהירות סיסמה חזקה וייחודית עם תפריט המילוי האוטומטי של Bitwarden באתר שבסיכון.",
+    "message": "צור במהירות סיסמה חזקה וייחודית עם תפריט המילוי האוטומטי של Vaultwing באתר שבסיכון.",
     "description": "Description of the generate password slide on the at-risk password page carousel"
   },
   "generatePasswordSlideImgAltPeriod": {
-    "message": "איור של תפריט המילוי האוטומטי של Bitwarden המציג סיסמה שנוצרה."
+    "message": "איור של תפריט המילוי האוטומטי של Vaultwing המציג סיסמה שנוצרה."
   },
   "updateInBitwarden": {
-    "message": "עדכן ב־Bitwarden"
+    "message": "עדכן ב־Vaultwing"
   },
   "updateInBitwardenSlideDesc": {
-    "message": "Bitwarden אז ינחה אותך לעדכן את הסיסמה במנהל הסיסמאות.",
+    "message": "Vaultwing אז ינחה אותך לעדכן את הסיסמה במנהל הסיסמאות.",
     "description": "Description of the update in Bitwarden slide on the at-risk password page carousel"
   },
   "updateInBitwardenSlideImgAltPeriod": {
-    "message": "איור של התראת Bitwarden המנחה את המשתמש לעדכן את הכניסה."
+    "message": "איור של התראת Vaultwing המנחה את המשתמש לעדכן את הכניסה."
   },
   "turnOnAutofill": {
     "message": "הפעל מילוי אוטומטי"
@@ -4345,10 +4345,10 @@
     "message": "שגיאה בקבלת נתוני מילוי אוטומטי"
   },
   "couldNotDecryptVaultItem": {
-    "message": "Bitwarden לא הצליח לפענח את פריט הכספת המפורט להלן. צור קשר עם תמיכת הלקוחות של Bitwarden ומסור את מזהה הפריט שלהלן כדי לבדוק אם ניתן לשחזר אותו."
+    "message": "Vaultwing לא הצליח לפענח את פריט הכספת המפורט להלן. צור קשר עם תמיכת הלקוחות של Vaultwing ומסור את מזהה הפריט שלהלן כדי לבדוק אם ניתן לשחזר אותו."
   },
   "couldNotDecryptVaultItems": {
-    "message": "Bitwarden לא הצליח לפענח את פריטי הכספת המפורטים להלן. צור קשר עם תמיכת הלקוחות של Bitwarden ומסור את מזהי הפריטים שלהלן כדי לבדוק אם ניתן לשחזר אותם."
+    "message": "Vaultwing לא הצליח לפענח את פריטי הכספת המפורטים להלן. צור קשר עם תמיכת הלקוחות של Vaultwing ומסור את מזהי הפריטים שלהלן כדי לבדוק אם ניתן לשחזר אותם."
   },
   "itemId": {
     "message": "מזהה פריט",
@@ -4458,11 +4458,11 @@
     }
   },
   "forwarderGeneratedBy": {
-    "message": "נוצר על ידי Bitwarden.",
+    "message": "נוצר על ידי Vaultwing.",
     "description": "Displayed with the address on the forwarding service's configuration screen."
   },
   "forwarderGeneratedByWithWebsite": {
-    "message": "אתר: $WEBSITE$. נוצר על ידי Bitwarden.",
+    "message": "אתר: $WEBSITE$. נוצר על ידי Vaultwing.",
     "description": "Displayed with the address on the forwarding service's configuration screen.",
     "placeholders": {
       "WEBSITE": {
@@ -4684,7 +4684,7 @@
     "message": "התראה נשלחה למכשיר שלך."
   },
   "notificationSentDevicePart1": {
-    "message": "בטל נעילת Bitwarden במכשיר שלך או ב"
+    "message": "בטל נעילת Vaultwing במכשיר שלך או ב"
   },
   "notificationSentDeviceAnchor": {
     "message": "יישום רשת"
@@ -5184,15 +5184,15 @@
     "message": "דלג לתוכן"
   },
   "bitwardenOverlayButton": {
-    "message": "לחצן תפריט מילוי אוטומטי של Bitwarden",
+    "message": "לחצן תפריט מילוי אוטומטי של Vaultwing",
     "description": "Page title for the iframe containing the overlay button"
   },
   "toggleBitwardenVaultOverlay": {
-    "message": "החלף מצב תפריט מילוי אוטומטי של Bitwaden",
+    "message": "החלף מצב תפריט מילוי אוטומטי של Vaultwing",
     "description": "Screen reader and tool tip label for the overlay button"
   },
   "bitwardenVault": {
-    "message": "תפריט מילוי אוטומטי של Bitwaden",
+    "message": "תפריט מילוי אוטומטי של Vaultwing",
     "description": "Page title in overlay"
   },
   "unlockYourAccountToViewMatchingLogins": {
@@ -5264,7 +5264,7 @@
     "description": "Screen reader text (aria-label) for new identity button within inline menu"
   },
   "bitwardenOverlayMenuAvailable": {
-    "message": "תפריט מילוי אוטומטי של Bitwarden זמין. הקש על מקש החץ למטה כדי לבחור.",
+    "message": "תפריט מילוי אוטומטי של Vaultwing זמין. הקש על מקש החץ למטה כדי לבחור.",
     "description": "Screen reader text for announcing when the overlay opens on the page"
   },
   "turnOn": {
@@ -5301,7 +5301,7 @@
     "message": "Import successful"
   },
   "importConfirmationBody": {
-    "message": "You’ve successfully imported $AMOUNT$ items into Bitwarden.",
+    "message": "You’ve successfully imported $AMOUNT$ items into Vaultwing.",
     "placeholders": {
       "amount": {
         "content": "$1",
@@ -5310,7 +5310,7 @@
     }
   },
   "importConfirmationBodySingular": {
-    "message": "You’ve successfully imported 1 item into Bitwarden."
+    "message": "You’ve successfully imported 1 item into Vaultwing."
   },
   "importConfirmationTipLabel": {
     "message": "Tip:"
@@ -5355,13 +5355,13 @@
     "message": "Something went wrong..."
   },
   "openingExtensionError": {
-    "message": "We had trouble opening the Bitwarden browser extension. Click the button to open it now."
+    "message": "We had trouble opening the Vaultwing browser extension. Click the button to open it now."
   },
   "openExtension": {
     "message": "Open extension"
   },
   "openingExtensionToolbarErrorPart1": {
-    "message": "We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon ",
+    "message": "We had trouble opening the Vaultwing browser extension. Open the Vaultwing icon ",
     "description": "This will be used as part of a larger sentence, broken up to include the Bitwarden icon. The full sentence will read 'We had trouble opening the Bitwarden browser extension. Open the Bitwarden icon [Bitwarden Icon] from the toolbar.'"
   },
   "openingExtensionToolbarErrorPart2": {
@@ -5707,7 +5707,7 @@
     "message": "Secure by design"
   },
   "importDataSecureByDesignBody": {
-    "message": "End-to-end encrypted handoff. Bitwarden never sees your $VENDOR$ login details.",
+    "message": "End-to-end encrypted handoff. Vaultwing never sees your $VENDOR$ login details.",
     "placeholders": {
       "vendor": {
         "content": "$1",
@@ -5882,7 +5882,7 @@
     "description": "Followed by a literal filename (my_passwords.json) rendered as code."
   },
   "importGnomeInstructionsFileHere": {
-    "message": "הקובץ שהתקבל כאן ל-Bitwarden.",
+    "message": "הקובץ שהתקבל כאן ל-Vaultwing.",
     "description": "Follows the my_passwords.json filename."
   },
   "importPasswordagentInstructions": {
@@ -6354,7 +6354,7 @@
     "message": "Log in with SSO"
   },
   "onePasswordSsoSwitchToSignInPage": {
-    "message": "Switch to the SSO sign-in page to finish importing into Bitwarden."
+    "message": "Switch to the SSO sign-in page to finish importing into Vaultwing."
   },
   "onePasswordSsoEncryptionKeyTransfer": {
     "message": "Encryption key transfer"
@@ -6579,7 +6579,7 @@
     "message": "חשבון פעיל"
   },
   "bitwardenAccount": {
-    "message": "חשבון Bitwarden"
+    "message": "חשבון Vaultwing"
   },
   "availableAccounts": {
     "message": "חשבונות זמינים"
@@ -6625,7 +6625,7 @@
     "description": "Label indicating the most common import formats"
   },
   "uriMatchDefaultStrategyHint": {
-    "message": "זיהוי התאמת URI הוא האופן שבו Bitwarden מזהה הצעות למילוי אוטומטי.",
+    "message": "זיהוי התאמת URI הוא האופן שבו Vaultwing מזהה הצעות למילוי אוטומטי.",
     "description": "Explains to the user that URI match detection determines how Bitwarden suggests autofill options, and clarifies that this default strategy applies when no specific match detection is set for a login item."
   },
   "regExAdvancedOptionWarning": {
@@ -6669,15 +6669,15 @@
     "description": "Body content for dialog which asks if the user wants to proceed to the browser's keyboard shortcut settings page"
   },
   "overrideDefaultBrowserAutofillTitle": {
-    "message": "להפוך את Bitwarden למנהל הסיסמאות ברירת המחדל שלך?",
+    "message": "להפוך את Vaultwing למנהל הסיסמאות ברירת המחדל שלך?",
     "description": "Dialog title facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutofillDescription": {
-    "message": "התעלמות מאפשרות זו עלולה לגרום לקונפליקטים בין הצעות למילוי אוטומטי של Bitwarden לאלו של הדפדפן שלך.",
+    "message": "התעלמות מאפשרות זו עלולה לגרום לקונפליקטים בין הצעות למילוי אוטומטי של Vaultwing לאלו של הדפדפן שלך.",
     "description": "Dialog message facilitating the ability to override a chrome browser's default autofill behavior"
   },
   "overrideDefaultBrowserAutoFillSettings": {
-    "message": "הפוך את Bitwaren למנהל הסיסמאות ברירת המחדל שלך",
+    "message": "הפוך את Vaultwing למנהל הסיסמאות ברירת המחדל שלך",
     "description": "Label for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerCalloutTitle": {
@@ -6685,7 +6685,7 @@
     "description": "Title for the callout that prompts users to set Bitwarden as their default password manager"
   },
   "defaultPasswordManagerCalloutDesc": {
-    "message": "תתבקש להעניק לדפדפן $BROWSER$ הרשאה כדי להפוך את Bitwarden למנהל הסיסמאות המוגדר כברירת מחדל שלך.",
+    "message": "תתבקש להעניק לדפדפן $BROWSER$ הרשאה כדי להפוך את Vaultwing למנהל הסיסמאות המוגדר כברירת מחדל שלך.",
     "description": "Description for the callout that prompts users to set Bitwarden as their default password manager",
     "placeholders": {
       "browser": {
@@ -6695,11 +6695,11 @@
     }
   },
   "privacyPermissionAdditionNotGrantedTitle": {
-    "message": "לא ניתן להגדיר את Bitwarden כמנהל הסיסמאות ברירת המחדל",
+    "message": "לא ניתן להגדיר את Vaultwing כמנהל הסיסמאות ברירת המחדל",
     "description": "Title for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "privacyPermissionAdditionNotGrantedDescription": {
-    "message": "אתה מוכרח להעניק הרשאות פרטיות של דפדפן ל־Bitwarden כדי להגדיר אותו כמנהל הסיסמאות ברירת המחדל.",
+    "message": "אתה מוכרח להעניק הרשאות פרטיות של דפדפן ל־Vaultwing כדי להגדיר אותו כמנהל הסיסמאות ברירת המחדל.",
     "description": "Description for the dialog that appears when the user has not granted the extension permission to set privacy settings"
   },
   "makeDefault": {
@@ -6707,10 +6707,10 @@
     "description": "Button text for the setting that allows overriding the default browser autofill settings"
   },
   "defaultPasswordManagerPromptTitle": {
-    "message": "הפוך את Bitwarden למנהל הסיסמאות המוגדר כברירת מחדל של הדפדפן שלך"
+    "message": "הפוך את Vaultwing למנהל הסיסמאות המוגדר כברירת מחדל של הדפדפן שלך"
   },
   "defaultPasswordManagerPromptTitleV2": {
-    "message": "הפוך את Bitwarden למנהל הסיסמאות המוגדר כברירת מחדל שלך",
+    "message": "הפוך את Vaultwing למנהל הסיסמאות המוגדר כברירת מחדל שלך",
     "description": "Label for the setting to make Bitwarden the default password manager"
   },
   "defaultPasswordManagerSettingHintV2": {
@@ -6722,13 +6722,13 @@
     "description": "Link text to browser autofill settings in the default password manager setting hint."
   },
   "defaultPasswordManagerPromptStep2AfterAllow": {
-    "message": "מתוך בקשת הדפדפן כדי לתת ל-Bitwarden הרשאה לשנות את ההגדרות שלך."
+    "message": "מתוך בקשת הדפדפן כדי לתת ל-Vaultwing הרשאה לשנות את ההגדרות שלך."
   },
   "defaultPasswordManagerPromptStep3": {
     "message": "נכבה את מנהל הסיסמאות המובנה של הדפדפן שלך כדי שתוכל ליהנות מחוויית התחברות מאובטחת."
   },
   "defaultPasswordManagerSuccessToast": {
-    "message": "Bitwarden הוגדר כמנהל הסיסמאות המוגדר כברירת מחדל בדפדפן שלך"
+    "message": "Vaultwing הוגדר כמנהל הסיסמאות המוגדר כברירת מחדל בדפדפן שלך"
   },
   "allow": {
     "message": "אשר",
@@ -7136,16 +7136,16 @@
     "message": "הורד קובץ מצורף"
   },
   "downloadBitwarden": {
-    "message": "הורד את Bitwarden"
+    "message": "הורד את Vaultwing"
   },
   "downloadBitwardenOnAllDevices": {
-    "message": "הורד את Bitwarden בכל המכשירים"
+    "message": "הורד את Vaultwing בכל המכשירים"
   },
   "getTheMobileApp": {
     "message": "קבל את היישום לנייד"
   },
   "getTheMobileAppDesc": {
-    "message": "גש אל הסיסמאות שלך בדרך עם היישום לנייד של Bitwarden."
+    "message": "גש אל הסיסמאות שלך בדרך עם היישום לנייד של Vaultwing."
   },
   "getTheDesktopApp": {
     "message": "קבל את היישום לשולחן העבודה"
@@ -7700,10 +7700,10 @@
     "message": "ביטול נעילה ביומטרי אינו זמין בשל קבצי מערכת המוגדרים באופן שגוי."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "ביטול נעילה ביומטרי אינו זמין בגלל שיישום שולחן העבודה של Bitwarden סגור."
+    "message": "ביטול נעילה ביומטרי אינו זמין בגלל שיישום שולחן העבודה של Vaultwing סגור."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
-    "message": "ביטול נעילה ביומטרי אינו זמין בגלל שהוא לא מופעל עבור $EMAIL$ ביישום שולחן העבודה של Bitwarden.",
+    "message": "ביטול נעילה ביומטרי אינו זמין בגלל שהוא לא מופעל עבור $EMAIL$ ביישום שולחן העבודה של Vaultwing.",
     "placeholders": {
       "email": {
         "content": "$1",
@@ -7735,7 +7735,7 @@
     "description": "Notification message for when a password has been regenerated"
   },
   "saveToBitwarden": {
-    "message": "שמור ב־Bitwarden",
+    "message": "שמור ב־Vaultwing",
     "description": "Confirmation message for saving a login to Bitwarden"
   },
   "spaceCharacterDescriptor": {
@@ -7976,13 +7976,13 @@
     "message": "Use folders to organize vault items. They're just for you. No one else will see or use them."
   },
   "introCarouselLabel": {
-    "message": "ברוך בואך אל Bitwarden"
+    "message": "ברוך בואך אל Vaultwing"
   },
   "securityPrioritized": {
     "message": "אבטחה, מועדפת"
   },
   "securityPrioritizedBody": {
-    "message": "שמור כניסות, כרטיסים, וזהויות לכספת המאובטחת שלך. Bitwarden משתמש בהצפנה מקצה־לקצה באפס ידיעה כדי להגן על מה שחשוב לך."
+    "message": "שמור כניסות, כרטיסים, וזהויות לכספת המאובטחת שלך. Vaultwing משתמש בהצפנה מקצה־לקצה באפס ידיעה כדי להגן על מה שחשוב לך."
   },
   "quickLogin": {
     "message": "כניסה מהירה וקלה"
@@ -8000,7 +8000,7 @@
     "message": "הנתונים שלך, מתי והיכן שאתה צריך אותם"
   },
   "secureDevicesBody": {
-    "message": "שמור מספר בלתי מוגבל של סיסמאות בין מספר בלתי מוגבל של מכשירים עם יישומי Bitwarden לנייד, דפדפן, ושולחן עבודה."
+    "message": "שמור מספר בלתי מוגבל של סיסמאות בין מספר בלתי מוגבל של מכשירים עם יישומי Vaultwing לנייד, דפדפן, ושולחן עבודה."
   },
   "nudgeBadgeAria": {
     "message": "התראה אחת"
@@ -8009,7 +8009,7 @@
     "message": "ייבא סיסמאות קיימות"
   },
   "emptyVaultNudgeBody": {
-    "message": "השתמש במייבא כדי להעביר במהירות כניסות אל Bitwarden מבלי להוסיף אותן באופן ידני."
+    "message": "השתמש במייבא כדי להעביר במהירות כניסות אל Vaultwing מבלי להוסיף אותן באופן ידני."
   },
   "emptyVaultNudgeButton": {
     "message": "ייבא עכשיו"
@@ -8128,7 +8128,7 @@
     "message": "אודות הגדרה זו"
   },
   "permitCipherDetailsDescription": {
-    "message": "Bitwarden ישתמש בכתובות URI של כניסות שמורות כדי לזהות באיזה סמל או URL לשינוי סיסמה יש להשתמש על מנת לשפר את החוויה שלך. לא נאסף או נשמר מידע כלשהו כאשר אתה משתמש בשירות זה."
+    "message": "Vaultwing ישתמש בכתובות URI של כניסות שמורות כדי לזהות באיזה סמל או URL לשינוי סיסמה יש להשתמש על מנת לשפר את החוויה שלך. לא נאסף או נשמר מידע כלשהו כאשר אתה משתמש בשירות זה."
   },
   "showQuickCopyActionsDetailsDescription": {
     "message": "הוסף 3 כפתורי העתקה מהירה ליד פריטים כדי להעתיק את שם המשתמש, הסיסמה או קוד האימות שלך ללוח."
@@ -8137,7 +8137,7 @@
     "message": "אין לך הרשאות כדי לראות עמוד זה. נסה להיכנס עם חשבון אחר."
   },
   "wasmNotSupported": {
-    "message": "WebAssembly אינו נתמך בדפדפן שלך או אינו מופעל. WebAssembly נדרש כדי להשתמש ביישום Bitwarden.",
+    "message": "WebAssembly אינו נתמך בדפדפן שלך או אינו מופעל. WebAssembly נדרש כדי להשתמש ביישום Vaultwing.",
     "description": "'WebAssembly' is a technical term and should not be translated."
   },
   "showMore": {
@@ -8225,7 +8225,7 @@
     "message": "שגיאה: לא ניתן לפענח"
   },
   "removeMasterPasswordForOrgUserKeyConnector": {
-    "message": "הארגון שלך אינו משתמש עוד בסיסמאות אב כדי להתחבר ל-Bitwarden. כדי להמשיך, אמת את הארגון והדומיין."
+    "message": "הארגון שלך אינו משתמש עוד בסיסמאות אב כדי להתחבר ל-Vaultwing. כדי להמשיך, אמת את הארגון והדומיין."
   },
   "continueWithLogIn": {
     "message": "המשך בהתחברות"
@@ -8311,7 +8311,7 @@
     "message": "הגדר שיטת פתיחת נעילה כדי לשנות את פעולת הקצוב שלך"
   },
   "sessionTimeoutSuppressedByConnectedDevice": {
-    "message": "מנוהל על ידי אפליקציית Bitwarden לשולחן העבודה. פתח את האפליקציה כדי לערוך."
+    "message": "מנוהל על ידי אפליקציית Vaultwing לשולחן העבודה. פתח את האפליקציה כדי לערוך."
   },
   "percentageCompleted": {
     "message": "$PERCENT$% הושלמו",
@@ -8404,13 +8404,13 @@
     "message": "הזן מספר כתובות דוא\"ל מופרדות בפסיק."
   },
   "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
+    "message": "user@example.com , user@acme.com"
   },
   "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
+    "message": "user@example.com, user@acme.com"
   },
   "downloadBitwardenApps": {
-    "message": "הורד את אפליקציות Bitwarden"
+    "message": "הורד את אפליקציות Vaultwing"
   },
   "emailProtected": {
     "message": "דוא\"ל מוגן"
@@ -8429,7 +8429,7 @@
     "message": "Synchronize unlock with desktop"
   },
   "syncUnlockWithDesktopDescription1": {
-    "message": "The Bitwarden browser extension and desktop app lock and unlock together. Biometrics will be used if available."
+    "message": "The Vaultwing browser extension and desktop app lock and unlock together. Biometrics will be used if available."
   },
   "sharedUnlockUnavailableUntrustedDevice": {
     "message": "פתיחת נעילה משותפת אינה זמינה מכיוון שבחרת לא לזכור מכשיר זה. כדי להפעיל הגדרה זו, נסה להתחבר שוב."
@@ -8438,13 +8438,13 @@
     "message": "נדרשת הרשאה חדשה"
   },
   "sharedUnlockDesktopPermissionDesc": {
-    "message": "כדי להשתמש בפתיחת נעילה משותפת, Bitwarden זקוק להרשאה לתקשר עם אפליקציית שולחן העבודה. כאשר תמשיך, הדפדפן שלך יבקש ממך לאשר זאת."
+    "message": "כדי להשתמש בפתיחת נעילה משותפת, Vaultwing זקוק להרשאה לתקשר עם אפליקציית שולחן העבודה. כאשר תמשיך, הדפדפן שלך יבקש ממך לאשר זאת."
   },
   "sharedUnlockDesktopPermissionWarning": {
-    "message": "Bitwarden ינעל ויטען מחדש. לאחר שתאשר, התוסף ייטען מחדש וינעל את הכספת שלך."
+    "message": "Vaultwing ינעל ויטען מחדש. לאחר שתאשר, התוסף ייטען מחדש וינעל את הכספת שלך."
   },
   "biometricPermissionDesc": {
-    "message": "כדי להשתמש בפתיחת נעילה ביומטרית, Bitwarden זקוק להרשאה לתקשר עם אפליקציית שולחן העבודה. כאשר תמשיך, הדפדפן שלך יבקש ממך לאשר זאת."
+    "message": "כדי להשתמש בפתיחת נעילה ביומטרית, Vaultwing זקוק להרשאה לתקשר עם אפליקציית שולחן העבודה. כאשר תמשיך, הדפדפן שלך יבקש ממך לאשר זאת."
   },
   "enterMonth": {
     "message": "הזן חודש."
@@ -8947,15 +8947,15 @@
     "message": "Unable to determine item ID"
   },
   "newExperienceDialogTitle": {
-    "message": "Bitwarden has a new look",
+    "message": "Vaultwing has a new look",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {
-    "message": "Better experience, same trusted security. The Bitwarden vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
+    "message": "Better experience, same trusted security. The Vaultwing vault has been redesigned based on your feedback, so things are easier to find and work like you'd expect.",
     "description": "Body copy of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogImgAlt": {
-    "message": "A preview of the redesigned Bitwarden vault.",
+    "message": "A preview of the redesigned Vaultwing vault.",
     "description": "Alt text for the screenshot shown in the dialog that introduces the redesigned vault."
   },
   "exploreTheNewVault": {

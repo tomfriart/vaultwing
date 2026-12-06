@@ -1,7 +1,6 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, inject, signal } from "@angular/core";
 import { Router } from "@angular/router";
 
-import { BitwardenLogo } from "@bitwarden/assets/svg";
 import { DeviceType } from "@bitwarden/common/enums";
 import { PlatformUtilsService } from "@bitwarden/common/platform/abstractions/platform-utils.service";
 import { ActionsService } from "@bitwarden/common/platform/actions";
@@ -9,6 +8,7 @@ import { SvgModule } from "@bitwarden/components";
 import { I18nPipe } from "@bitwarden/ui-common";
 
 import { BrowserApi } from "../../../../platform/browser/browser-api";
+import { VaultwingLogo } from "../../../../platform/popup/brand/vaultwing-logo";
 
 import { ImportConfirmationStateService } from "./import-confirmation-state.service";
 import {
@@ -44,7 +44,7 @@ export class ImportConfirmationBrowserComponent {
     inject(PlatformUtilsService).getDevice(),
   );
 
-  protected readonly logo = BitwardenLogo;
+  protected readonly logo = VaultwingLogo;
 
   // A refresh or deep link lands here with nothing to show.
   protected readonly confirmation = this.confirmationState.current();

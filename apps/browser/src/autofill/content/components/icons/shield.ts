@@ -4,20 +4,84 @@ import { html } from "lit";
 import { IconProps } from "../common-types";
 import { buildIconColorRule, ruleNames, themes } from "../constants/styles";
 
+/**
+ * The brand mark: the Vaultwarden gear (https://github.com/dani-garcia/vaultwarden,
+ * resources/vaultwarden-icon.svg, AGPL-3.0). The name is kept so existing callers are unchanged.
+ */
 export function Shield({ ariaHidden = true, color, theme }: IconProps) {
   const shapeColor = color || themes[theme].brandLogo;
 
   return html`
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 14 16"
+      viewBox="-56 -56 112 112"
       fill="none"
       aria-hidden="${ariaHidden}"
     >
-      <path
-        class=${css(buildIconColorRule(shapeColor, ruleNames.fill))}
-        d="M13.469.2A.647.647 0 0 0 13 0H1a.639.639 0 0 0-.468.2.641.641 0 0 0-.2.468v8a4.81 4.81 0 0 0 .348 1.777c.216.557.507 1.083.865 1.563.367.48.779.925 1.229 1.329.417.383.857.741 1.317 1.073.4.284.82.553 1.26.807.44.254.75.425.932.515.183.09.33.16.44.208.087.041.181.062.277.06a.58.58 0 0 0 .27-.063c.113-.05.259-.118.444-.208s.5-.262.932-.515c.432-.253.857-.523 1.26-.807.46-.332.9-.69 1.319-1.073.45-.404.861-.849 1.228-1.33.357-.48.648-1.005.865-1.562a4.79 4.79 0 0 0 .348-1.777v-8A.63.63 0 0 0 13.47.2Zm-1.547 8.54c0 2.9-4.921 5.392-4.921 5.392V1.714h4.92v7.027Z"
-      />
+      <defs>
+        <polygon id="vws-cog" points="51 0 46 -3 46 3" stroke-linejoin="round" stroke-width="3" />
+        <polygon
+          id="vws-mount"
+          points="0 -35 7 -42 -7 -42"
+          stroke-linejoin="round"
+          stroke-width="6"
+        />
+        <mask id="vws-holes">
+          <rect x="-60" y="-60" width="120" height="120" fill="#fff" />
+          <circle cy="-40" r="3" transform="rotate(0)" />
+          <circle cy="-40" r="3" transform="rotate(72)" />
+          <circle cy="-40" r="3" transform="rotate(144)" />
+          <circle cy="-40" r="3" transform="rotate(216)" />
+          <circle cy="-40" r="3" transform="rotate(288)" />
+        </mask>
+      </defs>
+      <g
+        mask="url(#vws-holes)"
+        class=${css(buildIconColorRule(shapeColor, ruleNames.fill), buildIconColorRule(shapeColor, ruleNames.stroke))}
+      >
+        <path
+          d="m-31.17-33.81 26.5 74.19h9.35l26.5-74.19h-9.77l-16.73 47.59q-1.66 4.57-2.81 8.62-1.14 3.95-1.87 7.59-.73-3.64-1.87-7.69-1.14-4.05-2.81-8.73l-16.62-47.38z"
+          stroke-width="4.5"
+        />
+        <circle r="43" fill="none" stroke-width="9" />
+        <use href="#vws-cog" transform="rotate(0)" />
+        <use href="#vws-cog" transform="rotate(11.25)" />
+        <use href="#vws-cog" transform="rotate(22.5)" />
+        <use href="#vws-cog" transform="rotate(33.75)" />
+        <use href="#vws-cog" transform="rotate(45)" />
+        <use href="#vws-cog" transform="rotate(56.25)" />
+        <use href="#vws-cog" transform="rotate(67.5)" />
+        <use href="#vws-cog" transform="rotate(78.75)" />
+        <use href="#vws-cog" transform="rotate(90)" />
+        <use href="#vws-cog" transform="rotate(101.25)" />
+        <use href="#vws-cog" transform="rotate(112.5)" />
+        <use href="#vws-cog" transform="rotate(123.75)" />
+        <use href="#vws-cog" transform="rotate(135)" />
+        <use href="#vws-cog" transform="rotate(146.25)" />
+        <use href="#vws-cog" transform="rotate(157.5)" />
+        <use href="#vws-cog" transform="rotate(168.75)" />
+        <use href="#vws-cog" transform="rotate(180)" />
+        <use href="#vws-cog" transform="rotate(191.25)" />
+        <use href="#vws-cog" transform="rotate(202.5)" />
+        <use href="#vws-cog" transform="rotate(213.75)" />
+        <use href="#vws-cog" transform="rotate(225)" />
+        <use href="#vws-cog" transform="rotate(236.25)" />
+        <use href="#vws-cog" transform="rotate(247.5)" />
+        <use href="#vws-cog" transform="rotate(258.75)" />
+        <use href="#vws-cog" transform="rotate(270)" />
+        <use href="#vws-cog" transform="rotate(281.25)" />
+        <use href="#vws-cog" transform="rotate(292.5)" />
+        <use href="#vws-cog" transform="rotate(303.75)" />
+        <use href="#vws-cog" transform="rotate(315)" />
+        <use href="#vws-cog" transform="rotate(326.25)" />
+        <use href="#vws-cog" transform="rotate(337.5)" />
+        <use href="#vws-cog" transform="rotate(348.75)" />
+        <use href="#vws-mount" transform="rotate(0)" />
+        <use href="#vws-mount" transform="rotate(72)" />
+        <use href="#vws-mount" transform="rotate(144)" />
+        <use href="#vws-mount" transform="rotate(216)" />
+        <use href="#vws-mount" transform="rotate(288)" />
+      </g>
     </svg>
   `;
 }
