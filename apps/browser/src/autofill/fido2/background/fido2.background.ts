@@ -23,7 +23,10 @@ import { ScriptInjectorService } from "../../../platform/services/abstractions/s
 import { AbortManager } from "../../../vault/background/abort-manager";
 import { Fido2ContentScript, Fido2ContentScriptId } from "../enums/fido2-content-script.enum";
 import { Fido2PortName } from "../enums/fido2-port-name.enum";
-import { BrowserFido2ParentWindowReference } from "../services/browser-fido2-user-interface.service";
+import {
+  BrowserFido2ParentWindowReference,
+  didRequestOpenPopout,
+} from "../services/browser-fido2-user-interface.service";
 
 import {
   Fido2BackgroundExtensionMessageHandlers,
@@ -510,11 +513,17 @@ export class Fido2Background implements Fido2BackgroundInterface {
         try {
           return await callback(data!, tab, abortController);
         } finally {
-          if (tab.id != null) {
-            await BrowserApi.focusTab(tab.id);
-          }
-          if (tab.windowId != null) {
-            await BrowserApi.focusWindow(tab.windowId);
+          // Return the user to the page once the passkey popout is done with. A request settled
+          // without opening the popout never moved the focus, so it must not pull its tab or window
+          // to the front. Pages can repeat such requests from a background tab or a minimized
+          // window, for example with an invalid relying party ID.
+          if (didRequestOpenPopout(tab)) {
+            if (tab.id != null) {
+              await BrowserApi.focusTab(tab.id);
+            }
+            if (tab.windowId != null) {
+              await BrowserApi.focusWindow(tab.windowId);
+            }
           }
         }
       });

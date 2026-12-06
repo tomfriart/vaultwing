@@ -122,6 +122,23 @@ export type BrowserFido2ParentWindowReference = chrome.tabs.Tab & {
 };
 
 /**
+ * The requests, by their parent window reference, for which the passkey popout was opened. Each
+ * request builds its own reference, so membership is scoped to a single request.
+ */
+const requestsThatOpenedPopout = new WeakSet<BrowserFido2ParentWindowReference>();
+
+/**
+ * Indicates whether the passkey popout was opened while handling the request the reference belongs
+ * to. A request that is settled without any user interface, such as one rejected for an invalid
+ * relying party, never took the focus away from the page.
+ *
+ * @param tab - The parent window reference the request was handled with.
+ */
+export function didRequestOpenPopout(tab: BrowserFido2ParentWindowReference): boolean {
+  return requestsThatOpenedPopout.has(tab);
+}
+
+/**
  * Browser implementation of the {@link Fido2UserInterfaceService}.
  * The user interface is implemented as a popout and the service uses the browser's messaging API to communicate with it.
  */
@@ -373,6 +390,7 @@ export class BrowserFido2UserInterfaceSession implements Fido2UserInterfaceSessi
     // Defensive measure in case an existing notification appeared before the passkey popout
     await BrowserApi.tabSendMessageData(this.tab, "closeNotificationBar");
 
+    requestsThatOpenedPopout.add(this.tab);
     const popoutId = await openFido2Popout(this.tab, {
       sessionId: this.sessionId,
       fallbackSupported: this.fallbackSupported,

@@ -30,7 +30,10 @@ import { BrowserScriptInjectorService } from "../../../platform/services/browser
 import { AbortManager } from "../../../vault/background/abort-manager";
 import { Fido2ContentScript, Fido2ContentScriptId } from "../enums/fido2-content-script.enum";
 import { Fido2PortName } from "../enums/fido2-port-name.enum";
-import { BrowserFido2ParentWindowReference } from "../services/browser-fido2-user-interface.service";
+import {
+  BrowserFido2ParentWindowReference,
+  didRequestOpenPopout,
+} from "../services/browser-fido2-user-interface.service";
 
 import { Fido2ExtensionMessage } from "./abstractions/fido2.background";
 import { Fido2Background } from "./fido2.background";
@@ -48,6 +51,12 @@ const sharedRegistrationOptions = {
   allFrames: true,
   ...sharedExecuteScriptOptions,
 };
+
+jest.mock("../services/browser-fido2-user-interface.service", () => ({
+  ...jest.requireActual("../services/browser-fido2-user-interface.service"),
+  didRequestOpenPopout: jest.fn(),
+}));
+const didRequestOpenPopoutMock = jest.mocked(didRequestOpenPopout);
 
 describe("Fido2Background", () => {
   const tabsQuerySpy: jest.SpyInstance = jest.spyOn(BrowserApi, "tabsQuery");
@@ -82,6 +91,7 @@ describe("Fido2Background", () => {
   ] as chrome.webNavigation.GetAllFrameResultDetails[];
 
   beforeEach(() => {
+    didRequestOpenPopoutMock.mockReturnValue(false);
     tabMock = mock<chrome.tabs.Tab>({
       id: 123,
       url: "https://example.com",
@@ -490,6 +500,7 @@ describe("Fido2Background", () => {
 
     describe("fido2RegisterCredentialRequest message", () => {
       it("creates a credential within the Fido2ClientService", async () => {
+        didRequestOpenPopoutMock.mockReturnValue(true);
         const message = mock<Fido2ExtensionMessage>({
           command: "fido2RegisterCredentialRequest",
           requestId: "123",
@@ -510,6 +521,22 @@ describe("Fido2Background", () => {
         );
         expect(focusTabSpy).toHaveBeenCalledWith(tabMock.id);
         expect(focusWindowSpy).toHaveBeenCalledWith(tabMock.windowId);
+      });
+
+      it("does not focus the tab or window when the request is settled without opening the popout", async () => {
+        didRequestOpenPopoutMock.mockReturnValue(false);
+        const message = mock<Fido2ExtensionMessage>({
+          command: "fido2RegisterCredentialRequest",
+          requestId: "123",
+          data: mock<CreateCredentialParams>(),
+        });
+
+        sendMockExtensionMessage(message, senderMock);
+        await flushPromises();
+
+        expect(fido2ClientService.createCredential).toHaveBeenCalled();
+        expect(focusTabSpy).not.toHaveBeenCalled();
+        expect(focusWindowSpy).not.toHaveBeenCalled();
       });
 
       it("passes the requesting sub-frame's URL rather than the tab's", async () => {
@@ -643,6 +670,7 @@ describe("Fido2Background", () => {
 
     describe("fido2GetCredentialRequest", () => {
       it("asserts a credential within the Fido2ClientService", async () => {
+        didRequestOpenPopoutMock.mockReturnValue(true);
         const message = mock<Fido2ExtensionMessage>({
           command: "fido2GetCredentialRequest",
           requestId: "123",
@@ -663,6 +691,38 @@ describe("Fido2Background", () => {
         );
         expect(focusTabSpy).toHaveBeenCalledWith(tabMock.id);
         expect(focusWindowSpy).toHaveBeenCalledWith(tabMock.windowId);
+      });
+
+      it("does not focus the tab or window when the request is settled without opening the popout", async () => {
+        didRequestOpenPopoutMock.mockReturnValue(false);
+        fido2ClientService.assertCredential.mockRejectedValue(new Error("SecurityError"));
+        const message = mock<Fido2ExtensionMessage>({
+          command: "fido2GetCredentialRequest",
+          requestId: "123",
+          data: mock<AssertCredentialParams>(),
+        });
+
+        sendMockExtensionMessage(message, senderMock);
+        await flushPromises();
+
+        expect(fido2ClientService.assertCredential).toHaveBeenCalled();
+        expect(focusTabSpy).not.toHaveBeenCalled();
+        expect(focusWindowSpy).not.toHaveBeenCalled();
+      });
+
+      it("checks for the popout against the reference the request was handled with", async () => {
+        didRequestOpenPopoutMock.mockReturnValue(false);
+        const message = mock<Fido2ExtensionMessage>({
+          command: "fido2GetCredentialRequest",
+          requestId: "123",
+          data: mock<AssertCredentialParams>(),
+        });
+
+        sendMockExtensionMessage(message, senderMock);
+        await flushPromises();
+
+        const handledReference = fido2ClientService.assertCredential.mock.calls[0][1];
+        expect(didRequestOpenPopoutMock).toHaveBeenCalledWith(handledReference);
       });
 
       it("requests a browser fallback when an enclosing frame's domain is excluded", async () => {
