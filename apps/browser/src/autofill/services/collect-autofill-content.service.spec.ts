@@ -4392,7 +4392,7 @@ describe("CollectAutofillContentService", () => {
       expect(collectAutofillContentService["pendingTopLayerTargets"].has(dialog)).toBe(true);
     });
 
-    it("tracks a top-layer candidate nested below an added node as a pending target", () => {
+    it("listens to a top-layer candidate nested below an added node once the queue drains", () => {
       const container = document.createElement("div");
       const wrapper = document.createElement("div");
       const nestedPopover = document.createElement("div");
@@ -4412,9 +4412,43 @@ describe("CollectAutofillContentService", () => {
         target: document.body,
       };
 
+      const listenSpy = jest.spyOn(
+        collectAutofillContentService as any,
+        "setupTopLayerCandidateListener",
+      );
+      const idle = jest.mocked(autofillUtils.requestIdleCallbackPolyfill);
+      const runNow = (callback: () => void) => {
+        callback();
+        return 0 as any;
+      };
+      // The mutation handler queues a drain, and the drain queues the listener setup.
+      idle.mockImplementationOnce(runNow).mockImplementationOnce(runNow);
+
       collectAutofillContentService["handleMutationObserverMutation"]([mutation]);
 
-      expect(collectAutofillContentService["pendingTopLayerTargets"].has(nestedPopover)).toBe(true);
+      expect(collectAutofillContentService["pendingAddedElements"].size).toBe(0);
+      expect(listenSpy).toHaveBeenCalledWith(nestedPopover);
+    });
+
+    it("does not search an added node's descendants until the queue drains", () => {
+      const wrapper = document.createElement("div");
+      wrapper.appendChild(document.createElement("dialog"));
+      document.body.appendChild(wrapper);
+      const querySpy = jest.spyOn(wrapper, "querySelectorAll");
+      const idle = jest.mocked(autofillUtils.requestIdleCallbackPolyfill);
+      idle.mockImplementationOnce(() => 0 as any);
+
+      collectAutofillContentService["handleMutationObserverMutation"]([
+        {
+          type: "childList",
+          addedNodes: [wrapper] as unknown as NodeList,
+          removedNodes: [] as unknown as NodeList,
+          target: document.body,
+        } as unknown as MutationRecord,
+      ]);
+
+      expect(querySpy).not.toHaveBeenCalledWith("[popover], dialog");
+      expect(collectAutofillContentService["pendingAddedElements"].has(wrapper)).toBe(true);
     });
   });
 

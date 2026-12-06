@@ -101,6 +101,8 @@ export class CollectAutofillContentService implements CollectAutofillContentServ
   // Attach the "toggle" listener at most once per element; WeakSet lets detached nodes GC.
   private topLayerListenedElements = new WeakSet<Element>();
   private pendingChildListUpdate = false;
+  /** Added elements whose descendants are still to be searched for popovers and dialogs. */
+  private pendingAddedElements: Set<Element> = new Set();
   private lastDetachedPurgeAt = -Infinity;
   private readonly detachedPurgeThrottleMs = 1000;
   private updateAfterMutationIdleCallback: number | NodeJS.Timeout | null = null;
@@ -1689,6 +1691,7 @@ export class CollectAutofillContentService implements CollectAutofillContentServ
     return (
       this.pendingAttributeMutations.size > 0 ||
       this.pendingTopLayerTargets.size > 0 ||
+      this.pendingAddedElements.size > 0 ||
       this.pendingChildListUpdate
     );
   }
@@ -1757,12 +1760,10 @@ export class CollectAutofillContentService implements CollectAutofillContentServ
             this.pendingTopLayerTargets.add(node);
           }
           // A popover or dialog nested under a non-candidate added node is still promoted to
-          // the top layer, so it can obscure the inline menu. The added node itself is the only
-          // thing checked above, so walk its descendants to register nested candidates too.
-          for (const descendant of node.querySelectorAll("[popover], dialog")) {
-            if (this.shouldListenToTopLayerCandidate(descendant)) {
-              this.pendingTopLayerTargets.add(descendant);
-            }
+          // the top layer, so it can obscure the inline menu. Its descendants are searched in
+          // the idle drain, so that the page's own work is not held up by the search.
+          if (node.firstElementChild) {
+            this.pendingAddedElements.add(node);
           }
         }
       }
@@ -1810,10 +1811,23 @@ export class CollectAutofillContentService implements CollectAutofillContentServ
     // and drain on the next cycle, mirroring the queue-swap the previous design relied on.
     const drainingAttributeMutations = this.pendingAttributeMutations;
     const drainingTopLayer = this.pendingTopLayerTargets;
+    const drainingAddedElements = this.pendingAddedElements;
     const childListNeeded = this.pendingChildListUpdate;
     this.pendingAttributeMutations = new Map();
     this.pendingTopLayerTargets = new Set();
+    this.pendingAddedElements = new Set();
     this.pendingChildListUpdate = false;
+
+    for (const element of drainingAddedElements) {
+      if (!element.isConnected) {
+        continue;
+      }
+      for (const descendant of element.querySelectorAll("[popover], dialog")) {
+        if (this.shouldListenToTopLayerCandidate(descendant)) {
+          drainingTopLayer.add(descendant);
+        }
+      }
+    }
 
     // Drain-time purge: throttled, so this only does work when the window elapsed since the wake-purge.
     this.purgeDetachedNodesIfDue();
