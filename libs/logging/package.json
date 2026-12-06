@@ -3,6 +3,7 @@
   "version": "0.0.1",
   "description": "Logging primitives",
   "private": true,
+  "sideEffects": false,
   "type": "commonjs",
   "main": "index.js",
   "types": "index.d.ts",

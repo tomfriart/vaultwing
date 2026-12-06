@@ -355,6 +355,16 @@ module.exports.buildConfig = function buildConfig(params) {
     optimization: {
       minimize: ENV !== "development",
       minimizer: [
+        // Vaultwing: the scripts that run inside web pages are minified too. They are loaded into
+        // every page and frame, so their size is parsed again and again. Class and function names
+        // are kept so that anything relying on them, and stack traces, still read sensibly.
+        new TerserPlugin({
+          include: [/content\/.*/, /notification\/.*/, /overlay\/.*/],
+          terserOptions: {
+            keep_classnames: true,
+            keep_fnames: true,
+          },
+        }),
         new TerserPlugin({
           exclude: [/content\/.*/, /notification\/.*/, /overlay\/.*/],
           terserOptions: {
