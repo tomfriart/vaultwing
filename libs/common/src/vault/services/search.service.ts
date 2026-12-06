@@ -33,6 +33,7 @@ export class SearchService implements SearchServiceAbstraction {
   isSendSearching$: Observable<boolean> = this._isSendSearching$.asObservable();
 
   private lunrSearchService: LunrSearchService;
+  private readonly basicSearchFieldsCache = new WeakMap<CipherViewLike, BasicSearchFields>();
 
   constructor(
     private logService: LogService,
@@ -131,43 +132,54 @@ export class SearchService implements SearchServiceAbstraction {
     const terms = normalizeSearchQuery(query.trim().toLowerCase()).split(/\s+/).filter(Boolean);
 
     return ciphers.filter((c) => {
-      return terms.every((term) => {
-        if (c.name != null && normalizeSearchQuery(c.name.toLowerCase()).indexOf(term) > -1) {
-          return true;
-        }
-        if (term.length >= 8 && uuidAsString(c.id).startsWith(term)) {
-          return true;
-        }
-        const subtitle = CipherViewLikeUtils.subtitle(c);
-        if (subtitle != null && normalizeSearchQuery(subtitle.toLowerCase()).indexOf(term) > -1) {
-          return true;
-        }
-
-        const login = CipherViewLikeUtils.getLogin(c);
-        if (
-          login &&
-          login.uris?.length &&
-          login.uris?.some((loginUri) => {
-            if (!loginUri?.uri) {
-              return false;
-            }
-            const hostname = CipherViewLikeUtils.getUriHostname(loginUri);
-            if (!hostname) {
-              return false;
-            }
-            return normalizeSearchQuery(hostname.toLowerCase()).indexOf(term) > -1;
-          })
-        ) {
-          return true;
-        }
-
-        const notes = CipherViewLikeUtils.getNotes(c);
-        if (notes && normalizeSearchQuery(notes.toLowerCase()).indexOf(term) > -1) {
-          return true;
-        }
-        return false;
-      });
+      const fields = this.getSearchFields(c);
+      return terms.every(
+        (term) =>
+          fields.name.includes(term) ||
+          (term.length >= 8 && fields.id.startsWith(term)) ||
+          fields.subtitle.includes(term) ||
+          fields.hostnames.some((hostname) => hostname.includes(term)) ||
+          fields.notes.includes(term),
+      );
     });
+  }
+
+  /**
+   * The lowercased, normalized text that basic search matches against, prepared once per vault
+   * item. Decrypting the vault produces new item objects, so an entry never outlives the item
+   * it was made from, and every keystroke after the first reuses it instead of normalizing every
+   * field and parsing every URI again.
+   */
+  private getSearchFields(cipher: CipherViewLike): BasicSearchFields {
+    const cached = this.basicSearchFieldsCache.get(cipher);
+    if (cached !== undefined) {
+      return cached;
+    }
+
+    const normalize = (value: string | null | undefined) =>
+      value == null ? "" : normalizeSearchQuery(value.toLowerCase());
+
+    const hostnames: string[] = [];
+    const login = CipherViewLikeUtils.getLogin(cipher);
+    for (const loginUri of login?.uris ?? []) {
+      if (!loginUri?.uri) {
+        continue;
+      }
+      const hostname = CipherViewLikeUtils.getUriHostname(loginUri);
+      if (hostname) {
+        hostnames.push(normalize(hostname));
+      }
+    }
+
+    const fields: BasicSearchFields = {
+      name: normalize(cipher.name),
+      id: cipher.id == null ? "" : uuidAsString(cipher.id),
+      subtitle: normalize(CipherViewLikeUtils.subtitle(cipher)),
+      hostnames,
+      notes: normalize(CipherViewLikeUtils.getNotes(cipher)),
+    };
+    this.basicSearchFieldsCache.set(cipher, fields);
+    return fields;
   }
 
   searchSends(sends: SendView[], query: string) {
@@ -203,6 +215,17 @@ export class SearchService implements SearchServiceAbstraction {
 }
 
 // Remove accents/diacritics characters from text. This regex is equivalent to the Diacritic unicode property escape, i.e. it will match all diacritic characters.
+/**
+ * The fields of a vault item that basic search matches against, already lowercased and normalized.
+ */
+type BasicSearchFields = {
+  name: string;
+  id: string;
+  subtitle: string;
+  hostnames: string[];
+  notes: string;
+};
+
 export function normalizeSearchQuery(query: string): string {
   return query?.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }

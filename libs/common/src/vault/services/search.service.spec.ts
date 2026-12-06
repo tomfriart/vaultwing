@@ -140,6 +140,30 @@ describe("SearchService", () => {
   });
 
   describe("searchCiphersBasic", () => {
+    it("gives the same results when the same items are searched again", () => {
+      const ciphers = [
+        createLoginCipherView("1", "Work email", ["https://mail.example.com"]),
+        createLoginCipherView("2", "Bank", ["https://bank.example.org"]),
+      ];
+
+      const first = service.searchCiphersBasic(ciphers, "mail");
+      const second = service.searchCiphersBasic(ciphers, "mail");
+      const byHost = service.searchCiphersBasic(ciphers, "bank.example");
+
+      expect(first.map((c) => c.id)).toEqual(["1"]);
+      expect(second.map((c) => c.id)).toEqual(["1"]);
+      expect(byHost.map((c) => c.id)).toEqual(["2"]);
+    });
+
+    it("matches an item's new contents once it is replaced by a newly decrypted object", () => {
+      const before = createCipherView("1", "Old name");
+      expect(service.searchCiphersBasic([before], "renamed")).toEqual([]);
+
+      const after = createCipherView("1", "Renamed item");
+
+      expect(service.searchCiphersBasic([after], "renamed")).toEqual([after]);
+    });
+
     describe("multi-word queries", () => {
       it("matches a cipher when terms appear non-contiguously in the name", () => {
         const ciphers = [createCipherView("cipher-1", "dog.jump vehicle.stream")];
