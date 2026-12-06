@@ -1,3 +1,7 @@
+import { setupLazyAutofillInjection } from "./lazy-autofill-injection";
+
 (function () {
-  void chrome.runtime.sendMessage({ command: "triggerAutofillScriptInjection" });
+  setupLazyAutofillInjection(globalThis.window, () => {
+    void chrome.runtime.sendMessage({ command: "triggerAutofillScriptInjection" });
+  });
 })();
